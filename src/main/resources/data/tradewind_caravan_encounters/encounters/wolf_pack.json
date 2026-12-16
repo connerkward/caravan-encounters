@@ -1,0 +1,27 @@
+{
+  "eventType": "WILDLIFE",
+  "weight": 3,
+  "groups": [
+    {
+      "idOrTag": "minecraft:wolf",
+      "countMin": 3,
+      "countMax": 5,
+      "nbt": []
+    }
+  ],
+  "biomeWhitelist": [],
+  "biomeBlacklist": [
+    "minecraft:river",
+    "minecraft:frozen_river",
+    "minecraft:ocean",
+    "minecraft:deep_ocean",
+    "minecraft:cold_ocean",
+    "minecraft:deep_cold_ocean",
+    "minecraft:lukewarm_ocean",
+    "minecraft:deep_lukewarm_ocean",
+    "minecraft:warm_ocean",
+    "minecraft:deep_warm_ocean",
+    "minecraft:frozen_ocean",
+    "minecraft:deep_frozen_ocean"
+  ]
+}

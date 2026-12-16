@@ -1,0 +1,29 @@
+{
+  "eventType": "AMBUSH",
+  "weight": 2,
+  "groups": [
+    {
+      "idOrTag": "minecraft:wolf",
+      "countMin": 3,
+      "countMax": 4,
+      "nbt": [
+        "{Attributes:[{Name:\"generic.attack_damage\",Base:3.0d}]}"
+      ]
+    }
+  ],
+  "biomeWhitelist": [],
+  "biomeBlacklist": [
+    "minecraft:river",
+    "minecraft:frozen_river",
+    "minecraft:ocean",
+    "minecraft:deep_ocean",
+    "minecraft:cold_ocean",
+    "minecraft:deep_cold_ocean",
+    "minecraft:lukewarm_ocean",
+    "minecraft:deep_lukewarm_ocean",
+    "minecraft:warm_ocean",
+    "minecraft:deep_warm_ocean",
+    "minecraft:frozen_ocean",
+    "minecraft:deep_frozen_ocean"
+  ]
+}

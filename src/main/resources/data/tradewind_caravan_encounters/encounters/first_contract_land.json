@@ -1,0 +1,33 @@
+{
+  "_comment": "MVP L14 = A: the first land contract's encounter. A broken-down wagon on the verge, one wheel missing, a salvage crate beside it and a few pillagers going through it. Vanilla mobs only. armedOnly: fired only when a contract arms it for a player (CaravanEncountersApi.armFirstContract / /ce firstcontract), never on the ambient roll.",
+  "eventType": "AMBUSH",
+  "weight": 0,
+  "armedOnly": true,
+  "groups": [
+    { "idOrTag": "minecraft:pillager", "countMin": 3, "countMax": 3, "nbt": [] }
+  ],
+  "place": [
+    { "block": "minecraft:spruce_slab[type=top]", "offset": [-1, 0, 0] },
+    { "block": "minecraft:spruce_slab[type=top]", "offset": [0, 0, 0] },
+    { "block": "minecraft:spruce_slab[type=top]", "offset": [1, 0, 0] },
+    { "block": "minecraft:spruce_slab[type=top]", "offset": [-1, 0, 1] },
+    { "block": "minecraft:spruce_slab[type=top]", "offset": [0, 0, 1] },
+    { "block": "minecraft:spruce_slab[type=bottom]", "offset": [1, 0, 1] },
+    { "block": "minecraft:spruce_fence", "offset": [-1, 1, 0] },
+    { "block": "minecraft:spruce_fence", "offset": [-1, 1, 1] },
+    { "block": "minecraft:white_carpet", "offset": [0, 1, 0] },
+    { "block": "minecraft:dark_oak_trapdoor[facing=north,open=true]", "offset": [-1, 0, -1] },
+    { "block": "minecraft:dark_oak_trapdoor[facing=north,open=true]", "offset": [1, 0, -1] },
+    { "block": "minecraft:dark_oak_trapdoor[facing=south,open=true]", "offset": [-1, 0, 2] },
+    { "block": "minecraft:dark_oak_fence", "offset": [-2, 0, 0] },
+    { "block": "minecraft:hay_block", "offset": [3, 0, -1] }
+  ],
+  "crate": {
+    "block": "minecraft:barrel[facing=up]",
+    "offset": [2, 0, 2],
+    "name": "Salvage Crate",
+    "lootTable": "tradewind_caravan_encounters:chests/salvage_crate"
+  },
+  "biomeWhitelist": [],
+  "biomeBlacklist": []
+}

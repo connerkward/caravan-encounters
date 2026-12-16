@@ -1,0 +1,33 @@
+{
+  "eventType": "AMBUSH",
+  "weight": 1,
+  "groups": [
+    {
+      "idOrTag": "minecraft:witch",
+      "countMin": 1,
+      "countMax": 1,
+      "nbt": []
+    },
+    {
+      "idOrTag": "minecraft:zombie",
+      "countMin": 2,
+      "countMax": 3,
+      "nbt": []
+    }
+  ],
+  "biomeWhitelist": [],
+  "biomeBlacklist": [
+    "minecraft:river",
+    "minecraft:frozen_river",
+    "minecraft:ocean",
+    "minecraft:deep_ocean",
+    "minecraft:cold_ocean",
+    "minecraft:deep_cold_ocean",
+    "minecraft:lukewarm_ocean",
+    "minecraft:deep_lukewarm_ocean",
+    "minecraft:warm_ocean",
+    "minecraft:deep_warm_ocean",
+    "minecraft:frozen_ocean",
+    "minecraft:deep_frozen_ocean"
+  ]
+}

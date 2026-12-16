@@ -1,0 +1,53 @@
+// caravan-encounters — NeoForge 1.21.1, server-side.
+// Server-side only. Compiles against the CARAVAN ROADS add-on API as a compileOnly dependency;
+// loads inert (never crashes) when the add-on / graph is absent.
+// Build: ./gw build (JDK 21). Needs the caravan-roads API jar first: copy caravanroads-api.jar from Caravan Roads' build/libs into libs/
+
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.149'
+}
+
+version = mod_version
+group = 'io.github.connerkward.caravanencounters'
+base { archivesName = 'tradewind_caravan_encounters-1.21.1-neoforge' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+    runs {
+        server {
+            server()
+            gameDirectory = project.file('run')
+        }
+    }
+    mods { caravanencounters { sourceSet(sourceSets.main) } }
+}
+
+dependencies {
+    // The Caravan Roads add-on API — compile-time only. At runtime the add-on provides the real classes;
+    // when absent the mod loads inert (or runs on its mock provider).
+    // libs/caravanroads-api.jar (gitignored): built by `./gw apiJar` in Caravan Roads, or taken from its release.
+    compileOnly files('libs/caravanroads-api.jar')
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version }
+}
+
+jar {
+    manifest {
+        attributes([
+            'Specification-Title'  : 'tradewind_caravan_encounters',
+            'Specification-Vendor' : 'connerkward',
+            'Specification-Version': '1',
+            'Implementation-Title' : project.name,
+            'Implementation-Version': project.version,
+            'Implementation-Vendor': 'connerkward'
+        ])
+    }
+}

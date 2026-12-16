@@ -1,0 +1,20 @@
+{
+  "eventType": "AMBUSH",
+  "weight": 2,
+  "groups": [
+    {
+      "idOrTag": "minecraft:drowned",
+      "countMin": 2,
+      "countMax": 3,
+      "nbt": [
+        "{HandItems:[{id:\"minecraft:trident\",Count:1b},{}]}"
+      ]
+    }
+  ],
+  "biomeWhitelist": [
+    "minecraft:river",
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp"
+  ],
+  "biomeBlacklist": []
+}

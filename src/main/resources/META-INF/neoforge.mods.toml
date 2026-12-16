@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/connerkward/caravan-encounters/issues"
+
+[[mods]]
+modId = "tradewind_caravan_encounters"
+version = "${version}"
+displayName = "Caravan Encounters"
+authors = "Conner Ward"
+description = '''Road and sea encounters along the roads Caravan Roads maps: ambushes, wandering traders, patrols, wildlife and rescues. Server-side; players do not need it. Specs are plain datapack JSON.'''
+
+# Caravan Roads provides the road graph the encounters are armed along.
+[[dependencies.tradewind_caravan_encounters]]
+modId = "tradewind_caravan_roads"
+type = "required"
+versionRange = "[2.0.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tradewind_caravan_encounters]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tradewind_caravan_encounters]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"

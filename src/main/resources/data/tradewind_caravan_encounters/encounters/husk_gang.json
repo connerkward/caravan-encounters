@@ -1,0 +1,16 @@
+{
+  "eventType": "AMBUSH",
+  "weight": 2,
+  "groups": [
+    {
+      "idOrTag": "minecraft:husk",
+      "countMin": 2,
+      "countMax": 4,
+      "nbt": []
+    }
+  ],
+  "biomeWhitelist": [
+    "minecraft:desert"
+  ],
+  "biomeBlacklist": []
+}

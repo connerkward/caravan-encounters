@@ -1,0 +1,8 @@
+build/
+run/
+.gradle/
+*.iml
+
+server.log
+.holder.pid
+libs/

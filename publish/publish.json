@@ -1,0 +1,32 @@
+{
+  "mod_id": "tradewind_caravan_encounters",
+  "display_name": "Caravan Encounters",
+  "slug": "caravan-encounters",
+  "summary": "Ambushes, wandering traders, patrols and rescues on the roads between villages. A server-side add-on for Caravan Roads; specs are plain datapack JSON.",
+  "license_id": "MIT",
+  "version_from": "gradle.properties",
+  "jar": "build/libs/tradewind_caravan_encounters-1.21.1-neoforge-{version}.jar",
+  "client_side": "unsupported",
+  "server_side": "required",
+  "modrinth_categories": ["mobs", "adventure"],
+  "curseforge_categories": ["Mobs", "Adventure and RPG"],
+  "dependencies": [
+    {"name": "Caravan Roads", "modrinth": "caravan-roads", "curseforge": "caravan-roads", "type": "required"}
+  ],
+  "links": {
+    "source": "https://github.com/connerkward/caravan-encounters",
+    "issues": "https://github.com/connerkward/caravan-encounters/issues"
+  },
+  "listing": {
+    "modrinth": "publish/MODRINTH.md",
+    "curseforge": "publish/CURSEFORGE.md",
+    "changelog": "publish/CHANGELOG.md",
+    "icon": "publish/icon.png",
+    "banner": "publish/banner.png"
+  },
+  "gallery": [],
+  "export": {
+    "exclude": ["build/**", "run/**", ".gradle/**", "libs/**", "docs/wagons-integration-plan.md", "tools/rcon.py"],
+    "jar_exclude": []
+  }
+}

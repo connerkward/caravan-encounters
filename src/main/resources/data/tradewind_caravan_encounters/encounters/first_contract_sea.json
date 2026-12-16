@@ -1,0 +1,49 @@
+{
+  "_comment": "MVP L5 (+ L6 = A): the first sea contract's encounter. A raider of the player's ship family when one exists (familyRaiders), else a squall on the one 512-block weather cell (radius 0) and a drifting hulk with a salvage crate and a few drowned. Vanilla mobs only. The squall needs Atmospherics; without it the command is skipped and the wreck still spawns. armedOnly: fired only when a contract arms it.",
+  "eventType": "AMBUSH",
+  "weight": 0,
+  "armedOnly": true,
+  "familyRaiders": [
+    {
+      "family": "smallships",
+      "vehicleNamespace": "smallships",
+      "requiresMod": "tradewind_pillager_raiders",
+      "commands": ["searaids_ss force {player} 1"]
+    }
+  ],
+  "commands": [
+    "execute in {dim} positioned {x} {y} {z} run atmospherics weather squall 600 0"
+  ],
+  "groups": [
+    { "idOrTag": "minecraft:drowned", "countMin": 2, "countMax": 2, "nbt": [] },
+    { "idOrTag": "minecraft:drowned", "countMin": 1, "countMax": 1,
+      "nbt": ["{HandItems:[{id:\"minecraft:trident\",Count:1b},{}],HandDropChances:[0.0f,0.0f]}"] }
+  ],
+  "place": [
+    { "block": "minecraft:dark_oak_planks", "offset": [-2, -1, 0] },
+    { "block": "minecraft:dark_oak_planks", "offset": [-1, -1, 0] },
+    { "block": "minecraft:dark_oak_planks", "offset": [0, -1, 0] },
+    { "block": "minecraft:dark_oak_planks", "offset": [1, -1, 0] },
+    { "block": "minecraft:dark_oak_planks", "offset": [2, -1, 0] },
+    { "block": "minecraft:dark_oak_planks", "offset": [-2, -1, 1] },
+    { "block": "minecraft:dark_oak_planks", "offset": [-1, -1, 1] },
+    { "block": "minecraft:dark_oak_planks", "offset": [0, -1, 1] },
+    { "block": "minecraft:dark_oak_planks", "offset": [1, -1, 1] },
+    { "block": "minecraft:dark_oak_planks", "offset": [-1, -1, 2] },
+    { "block": "minecraft:dark_oak_planks", "offset": [0, -1, 2] },
+    { "block": "minecraft:dark_oak_planks", "offset": [1, -1, 2] },
+    { "block": "minecraft:dark_oak_slab[type=bottom]", "offset": [-2, 0, 0] },
+    { "block": "minecraft:dark_oak_slab[type=bottom]", "offset": [2, 0, 0] },
+    { "block": "minecraft:stripped_dark_oak_log[axis=x]", "offset": [-2, 0, 1] },
+    { "block": "minecraft:stripped_dark_oak_log[axis=x]", "offset": [-1, 0, 1] },
+    { "block": "minecraft:dark_oak_fence", "offset": [1, 0, 2] }
+  ],
+  "crate": {
+    "block": "minecraft:barrel[facing=up]",
+    "offset": [0, 0, 1],
+    "name": "Salvage Crate",
+    "lootTable": "tradewind_caravan_encounters:chests/salvage_crate"
+  },
+  "biomeWhitelist": [],
+  "biomeBlacklist": []
+}

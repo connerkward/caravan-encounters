@@ -1,0 +1,23 @@
+{
+  "eventType": "AMBUSH",
+  "weight": 2,
+  "groups": [
+    {
+      "idOrTag": "minecraft:stray",
+      "countMin": 2,
+      "countMax": 4,
+      "nbt": []
+    }
+  ],
+  "biomeWhitelist": [
+    "minecraft:snowy_plains",
+    "minecraft:ice_spikes",
+    "minecraft:snowy_taiga",
+    "minecraft:snowy_beach",
+    "minecraft:grove",
+    "minecraft:snowy_slopes",
+    "minecraft:frozen_peaks",
+    "minecraft:jagged_peaks"
+  ],
+  "biomeBlacklist": []
+}
