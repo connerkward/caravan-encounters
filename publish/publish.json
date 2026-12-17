@@ -1,17 +1,29 @@
 {
   "mod_id": "tradewind_caravan_encounters",
-  "display_name": "Caravan Encounters",
+  "display_name": "Caravan Roads: Encounters",
   "slug": "caravan-encounters",
-  "summary": "Ambushes, wandering traders, patrols and rescues on the roads between villages. A server-side add-on for Caravan Roads; specs are plain datapack JSON.",
+  "summary": "Ambushes, wandering traders, patrols and rescues turn up on the roads between villages. Dozens of ready-made events, and you can add your own. Server-side add-on for Caravan Roads.",
+  "tagline": "Ambushes, traders and patrols on the road between towns",
   "license_id": "MIT",
   "version_from": "gradle.properties",
   "jar": "build/libs/tradewind_caravan_encounters-1.21.1-neoforge-{version}.jar",
   "client_side": "unsupported",
   "server_side": "required",
-  "modrinth_categories": ["mobs", "adventure"],
-  "curseforge_categories": ["Mobs", "Adventure and RPG"],
+  "modrinth_categories": [
+    "mobs",
+    "adventure"
+  ],
+  "curseforge_categories": [
+    "Mobs",
+    "Adventure and RPG"
+  ],
   "dependencies": [
-    {"name": "Caravan Roads", "modrinth": "caravan-roads", "curseforge": "caravan-roads", "type": "required"}
+    {
+      "name": "Caravan Roads",
+      "modrinth": "caravan-roads",
+      "curseforge": "caravan-roads",
+      "type": "required"
+    }
   ],
   "links": {
     "source": "https://github.com/connerkward/caravan-encounters",
@@ -24,9 +36,36 @@
     "icon": "publish/icon.png",
     "banner": "publish/banner.png"
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "file": "caravan-encounters-01-pillager-warband-at-the-verge.png",
+      "title": "A pillager warband at the verge",
+      "description": "An ambush waiting beside a Caravan Roads route, four crossbowmen with the road running past them."
+    },
+    {
+      "file": "caravan-encounters-02-ambush-on-the-road.png",
+      "title": "Ambush on the road",
+      "description": "The warband closes on a traveller mid-road; events fire between villages, never at a village gate."
+    },
+    {
+      "file": "caravan-encounters-03-warband-by-the-roadside.png",
+      "title": "Warband by the roadside",
+      "description": "Vanilla mobs only: the encounter is one small datapack spec and the land picks who turns up."
+    }
+  ],
   "export": {
-    "exclude": ["build/**", "run/**", ".gradle/**", "libs/**", "docs/wagons-integration-plan.md", "tools/rcon.py"],
+    "exclude": [
+      "build/**",
+      "run/**",
+      ".gradle/**",
+      "libs/**",
+      "docs/wagons-integration-plan.md",
+      "tools/rcon.py"
+    ],
     "jar_exclude": []
+  },
+  "curseforge": {
+    "project_id": 1878875,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/caravan-roads-encounters"
   }
 }

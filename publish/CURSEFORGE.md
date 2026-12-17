@@ -17,20 +17,23 @@ made_by: "Conner Ward via Opus 5.5 2026"
 
 The road between two villages should not always be empty.
 
-**Caravan Encounters** places small scripted events along the roads that **Caravan Roads** maps. Walk or ride a long road and you may meet a pillager band waiting at the verge, a wandering trader with his llamas, an iron golem on patrol, a wolf pack, or a zombie villager someone has to rescue. Some stretches stay quiet on purpose.
+Walk or ride a long road between towns and something may be waiting. A pillager band at the verge. A wandering trader leading his llamas. An iron golem on patrol. A wolf pack at dusk, or a zombie villager someone needs to get to safety. Some stretches stay quiet on purpose, and that makes the rest feel real.
 
-## Features
-- **Thirty-nine ready-made encounters** across ambushes, traders, patrols, wildlife and rescues, with biome rules (husks in deserts, strays in the cold, drowned in wet country).
-- **Fair by design.** Events arm on the middle of a long road, never near a village, with cooldowns per road, village and player, and a cap on how many run at once.
-- **Your own encounters.** Each one is a small JSON file in a datapack (`data/<namespace>/encounters/`): mobs, counts, gear, effects, biomes and weight. Reload with `/reload`.
-- **Tunable.** One config file sets spacing, trigger distance, cooldowns and how often each kind of event rolls.
-- **Commands** for operators: `/tradewind_caravan_encounters status`, `list`, `fire`, `arm` and more.
+<!-- gallery -->
+
+## What it adds
+- **Dozens of road events:** ambushes, traders, patrols, wildlife and rescues.
+- **The land decides.** Husks turn up in deserts, strays in the cold and drowned in wet country.
+- **Fair by design.** Events happen mid-road, never at a village gate, with cooldowns so one road does not become a gauntlet.
+- **Your own events.** Each encounter is a small datapack file, so server owners can write new ones.
+- **Vanilla mobs only,** with no change to how they behave outside these events.
+
+## Getting started
+Just travel. Take a long road between two villages and see who you meet. How often events happen is set in the config.
+
+## Works with
+- **Caravan Roads:** required; it knows where the roads are.
+- **Contracts and Crates:** a delivery along a road gets more interesting.
 
 ## Requirements
-- Minecraft 1.21.1, NeoForge
-- [Caravan Roads](https://modrinth.com/mod/caravan-roads) (which needs Country Roads)
-- Server side only: players do not need to install it.
-
-## Good to know
-- Vanilla mobs only. It never changes how vanilla mobs behave outside its own events.
-- Extra encounters can also be dropped into `config/caravanencounters_extra.json`.
+Minecraft 1.21.1 and NeoForge, plus [Caravan Roads](https://modrinth.com/mod/caravan-roads), which needs Country Roads. Server only: players do not need to install it.
